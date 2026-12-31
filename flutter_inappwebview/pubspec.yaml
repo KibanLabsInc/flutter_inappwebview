@@ -1,9 +1,11 @@
 name: flutter_inappwebview
 description: A Flutter plugin that allows you to add an inline webview, to use an headless webview, and to open an in-app browser window.
-version: 6.1.5
+version: 6.1.5-afero.2
 homepage: https://inappwebview.dev/
 repository: https://github.com/pichillilorenzo/flutter_inappwebview
 issue_tracker: https://github.com/pichillilorenzo/flutter_inappwebview/issues
+publish_to: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview
+
 funding:
   - https://inappwebview.dev/donate/
 topics:
@@ -21,8 +23,12 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_inappwebview_platform_interface: ^1.3.0
-  flutter_inappwebview_android: ^1.1.3
-  flutter_inappwebview_ios: ^1.1.2
+  flutter_inappwebview_android:
+    hosted: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview-android
+    version: ^1.1.3-afero.1
+  flutter_inappwebview_ios:
+    hosted: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview-ios
+    version: ^1.1.2-afero.1
   flutter_inappwebview_macos: ^1.1.2
   flutter_inappwebview_web: ^1.1.2
   flutter_inappwebview_windows: ^0.6.0

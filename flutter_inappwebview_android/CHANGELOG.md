@@ -1,3 +1,7 @@
+## 1.1.3-afero.1
+
+- Use `proguard-android-optimize.txt`: Android Gradle Plugin 9 no longer supports `getDefaultProguardFile('proguard-android.txt')`
+
 ## 1.1.3
 
 - Updated flutter_inappwebview_platform_interface version to ^1.3.0
