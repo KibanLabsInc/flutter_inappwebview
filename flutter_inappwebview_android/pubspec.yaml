@@ -1,10 +1,10 @@
 name: flutter_inappwebview_android
 description: Android implementation of the flutter_inappwebview plugin.
-version: 1.1.3-afero.1
+version: 1.1.3-afero.2
 homepage: https://inappwebview.dev/
 repository: https://github.com/pichillilorenzo/flutter_inappwebview/tree/master/flutter_inappwebview_android
 issue_tracker: https://github.com/pichillilorenzo/flutter_inappwebview/issues
-publish_to: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview-android
+publish_to: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview
 
 funding:
   - https://inappwebview.dev/donate/

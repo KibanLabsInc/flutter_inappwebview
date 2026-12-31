@@ -1,7 +1,7 @@
 ## 6.1.5-afero.2
 
-- `flutter_inappwebview_android`: `^1.1.3` -> `^1.1.3-afero.1` (Afero JFrog), for Android Gradle Plugin 9
-- `flutter_inappwebview_ios`: `^1.1.2-afero.1` (Afero JFrog), as published in 6.1.5-afero.1
+- `flutter_inappwebview_android`: `^1.1.3` -> `1.1.3-afero.2` (Afero JFrog, pinned), for Android Gradle Plugin 9
+- `flutter_inappwebview_ios`: `1.1.2-afero.1` (Afero JFrog, pinned), unchanged from 6.1.5-afero.1
 
 ## 6.1.5
 

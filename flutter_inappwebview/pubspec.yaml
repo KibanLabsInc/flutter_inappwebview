@@ -24,11 +24,11 @@ dependencies:
     sdk: flutter
   flutter_inappwebview_platform_interface: ^1.3.0
   flutter_inappwebview_android:
-    hosted: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview-android
-    version: ^1.1.3-afero.1
+    hosted: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview
+    version: 1.1.3-afero.2
   flutter_inappwebview_ios:
     hosted: https://afero.jfrog.io/artifactory/api/pub/flutter-inappwebview-ios
-    version: ^1.1.2-afero.1
+    version: 1.1.2-afero.1
   flutter_inappwebview_macos: ^1.1.2
   flutter_inappwebview_web: ^1.1.2
   flutter_inappwebview_windows: ^0.6.0

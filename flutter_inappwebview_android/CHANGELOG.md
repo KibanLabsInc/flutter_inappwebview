@@ -1,4 +1,4 @@
-## 1.1.3-afero.1
+## 1.1.3-afero.2
 
 - Use `proguard-android-optimize.txt`: Android Gradle Plugin 9 no longer supports `getDefaultProguardFile('proguard-android.txt')`
 
