@@ -1,5 +1,7 @@
 ## 1.1.3-afero.2
 
+First Afero release of this package. The `-afero.2` suffix matches `flutter_inappwebview 6.1.5-afero.2`, the release it ships in; there is no `1.1.3-afero.1`.
+
 - Use `proguard-android-optimize.txt`: Android Gradle Plugin 9 no longer supports `getDefaultProguardFile('proguard-android.txt')`
 
 ## 1.1.3
