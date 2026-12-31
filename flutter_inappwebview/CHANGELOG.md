@@ -1,3 +1,15 @@
+## 6.1.5-afero.2
+
+- `flutter_inappwebview_android`: `^1.1.3` -> `1.1.3-afero.2` (Afero JFrog, pinned), for Android Gradle Plugin 9
+- `flutter_inappwebview_ios`: `1.1.2-afero.1` (Afero JFrog, pinned), unchanged from 6.1.5-afero.1
+
+## 6.1.5-afero.1
+
+Published to Afero JFrog in March 2025 but never committed to this branch; recorded here from the published package.
+
+- `flutter_inappwebview_ios`: `^1.1.2` -> `^1.1.2-afero.1` (Afero JFrog `flutter-inappwebview-ios`): iOS keyboard inset fix (HMA-6814, upstream [#1947](https://github.com/pichillilorenzo/flutter_inappwebview/issues/1947))
+- `publish_to`: Afero JFrog `flutter-inappwebview`
+
 ## 6.1.5
 
 - Updated dependencies to the latest versions for all platform implementations:
